@@ -1,0 +1,109 @@
+.birthday-page{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#fff5fa,#ffd6e7,#ffc6df);
+
+}
+
+
+/* English text */
+
+.birthday-page .english-text{
+
+    font-family:Georgia, "Times New Roman", serif;
+
+}
+
+
+/* Arabic text */
+
+.birthday-page .arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+
+
+.birthday-page h1{
+
+    font-size:70px;
+
+    color:#ff4f8b;
+
+}
+
+
+
+.birthday-page h2{
+
+    margin:20px 0;
+
+}
+
+
+
+.birthday-page p{
+
+    width:600px;
+
+    max-width:90%;
+
+    margin:30px;
+
+    line-height:2;
+
+}
+
+
+
+.birthday-page button{
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    background:#ff4f8b;
+
+    color:white;
+
+    font-size:20px;
+
+}
+
+@media (max-width:768px){
+
+    h1{
+
+        font-size:32px !important;
+
+    }
+
+    h2{
+
+        font-size:24px !important;
+
+    }
+
+    p{
+
+        font-size:18px !important;
+
+        line-height:1.8;
+
+    }
+
+}

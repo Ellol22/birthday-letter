@@ -1,19 +1,36 @@
 import "./Hero.css";
 import { useApp } from "../../context/AppContext";
 
+
 function Hero(){
 
     const { setStep } = useApp();
+
 
     return(
 
         <div className="hero">
 
-            <div className="hero-card">
 
-                <h3>🎂 Happy Birthday 🎂</h3>
+            <div className="hero-card english-text">
 
-                <h1>Shamshomty ❤️</h1>
+
+                <h3>
+
+                    🎂 Happy Birthday 🎂
+
+                </h3>
+
+
+
+                <h1>
+
+                    Shamshomty ❤️
+
+                </h1>
+
+
+
 
                 <p>
 
@@ -21,20 +38,29 @@ function Hero(){
 
                 </p>
 
+
+
+
                 <button
+
                 onClick={()=>setStep("password")}
+
                 >
 
                     Open My Heart ❤️
 
                 </button>
 
+
+
             </div>
+
 
         </div>
 
     )
 
 }
+
 
 export default Hero;

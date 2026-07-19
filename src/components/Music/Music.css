@@ -1,0 +1,38 @@
+.music-button{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#ff5c9d;
+
+    color:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    box-shadow:0 0 20px #ff5c9d;
+
+    z-index:999;
+
+    transition:.3s;
+
+}
+
+
+.music-button:hover{
+
+    transform:scale(1.1);
+
+}

@@ -1,0 +1,366 @@
+.final-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle at top,#fff,#ffd6e7,#ffb6d9);
+
+    padding:40px;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+
+/* قلوب الخلفية */
+
+.floating-hearts{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    font-size:35px;
+
+    opacity:.5;
+
+    animation:floatHearts 8s linear infinite;
+
+    pointer-events:none;
+
+}
+
+
+
+@keyframes floatHearts{
+
+
+    0%{
+
+        transform:translateY(100vh);
+
+    }
+
+
+    100%{
+
+        transform:translateY(-120vh);
+
+    }
+
+}
+
+
+
+
+
+.gift-section h1{
+
+    color:#ff4f8b;
+
+    font-size:55px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.gift-box{
+
+    font-size:140px;
+
+    cursor:pointer;
+
+    filter:drop-shadow(0 15px 15px rgba(255,80,140,.3));
+
+}
+
+
+
+.gift-section p{
+
+    font-size:22px;
+
+    margin-top:20px;
+
+}
+
+
+
+
+
+.final-message{
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+
+    border-radius:30px;
+
+    max-width:750px;
+
+    box-shadow:
+    0 20px 50px rgba(255,80,140,.25);
+
+}
+
+
+
+
+
+.heart{
+
+    font-size:110px;
+
+    animation:beat 1s infinite;
+
+    filter:drop-shadow(0 0 20px pink);
+
+}
+
+
+
+
+
+.final-message h1{
+
+    color:#ff4f8b;
+
+    font-size:65px;
+
+    margin:10px;
+
+}
+
+
+
+
+.final-message h2{
+
+    font-size:35px;
+
+    color:#444;
+
+    margin:20px;
+
+}
+
+
+
+
+.final-message p{
+
+    line-height:2;
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    font-size:21px;
+
+    color:#444;
+
+}
+
+
+
+
+
+.final-message h3{
+
+    color:#ff4f8b;
+
+    font-size:28px;
+
+}
+
+
+
+
+.final-message span{
+
+    color:#777;
+
+    font-size:20px;
+
+}
+
+
+
+
+
+@keyframes beat{
+
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+
+}
+
+
+
+
+
+@media(max-width:600px){
+
+
+    .final-message{
+
+        padding:25px;
+
+    }
+
+
+    .final-message h1{
+
+        font-size:42px;
+
+    }
+
+
+    .final-message h2{
+
+        font-size:28px;
+
+    }
+
+
+    .final-message p{
+
+        font-size:18px;
+
+    }
+
+
+}
+
+.arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+
+
+.english-text{
+
+    font-family:Georgia, "Times New Roman", serif;
+
+}
+
+.final-photo{
+
+    width:320px;
+
+    max-width:90%;
+
+    display:block;
+
+    margin:25px auto 35px;
+
+    border-radius:22px;
+
+    border:5px solid white;
+
+    box-shadow:
+        0 15px 40px rgba(255,79,139,.35);
+
+    animation:photoAppear 1s ease;
+
+    transition:.35s;
+
+}
+
+.final-photo:hover{
+
+    transform:scale(1.03);
+
+}
+
+@keyframes photoAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .final-message{
+
+        width:90%;
+
+        padding:25px;
+
+    }
+
+    .final-photo{
+
+        width:220px;
+
+    }
+
+    .heart{
+
+        font-size:75px;
+
+    }
+
+    .final-message h1{
+
+        font-size:38px;
+
+    }
+
+    .final-message h2{
+
+        font-size:26px;
+
+    }
+
+}

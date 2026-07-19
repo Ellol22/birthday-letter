@@ -1,0 +1,250 @@
+.letter-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:80px 20px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #fff0f6,
+    #ffd6e7
+    );
+
+}
+
+
+
+.paper{
+
+    width:min(900px,90%);
+
+
+    background:
+
+    linear-gradient(
+    to bottom,
+    #fffdf8,
+    #fff8f0
+    );
+
+
+    padding:60px;
+
+
+    border-radius:15px;
+
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.15);
+
+
+    line-height:2;
+
+
+    font-size:22px;
+
+
+    white-space:pre-wrap;
+
+
+    position:relative;
+
+
+    animation:letterOpen 1s ease;
+
+}
+
+
+
+
+/* شكل الورقة */
+
+.paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    right:15px;
+
+    bottom:15px;
+
+
+    border:2px dashed rgba(255,79,139,.25);
+
+    border-radius:10px;
+
+    pointer-events:none;
+
+}
+
+
+
+
+
+.paper h1{
+
+    color:#ff4f8b;
+
+
+    margin-bottom:40px;
+
+
+    text-align:center;
+
+
+    font-size:40px;
+
+}
+
+
+
+
+/* النص */
+
+.paper .letter-text{
+
+    direction:rtl;
+
+    text-align:right;
+
+    color:#444;
+
+}
+
+
+
+
+
+.paper button{
+
+    display:block;
+
+
+    margin:45px auto 0;
+
+
+    padding:15px 35px;
+
+
+    border:none;
+
+
+    border-radius:40px;
+
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #ff5c9d,
+    #ff8fbc
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 10px 25px rgba(255,92,157,.35);
+
+
+    transition:.3s;
+
+}
+
+
+
+
+.paper button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+}
+
+
+
+
+@keyframes letterOpen{
+
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(50px)
+        scale(.9);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+
+.english-text{
+
+    font-family:Georgia, "Times New Roman", serif;
+
+}
+
+
+
+.arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+
+@media (max-width:768px){
+
+    .paper{
+
+        padding:30px 20px;
+
+    }
+
+    .paper h1{
+
+        font-size:30px;
+
+    }
+
+    .paper{
+
+        font-size:18px;
+
+    }
+
+}

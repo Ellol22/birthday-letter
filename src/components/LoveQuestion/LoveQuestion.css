@@ -69,3 +69,36 @@
     background:#999;
 
 }
+
+
+.arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+@media (max-width:768px){
+
+    h1{
+
+        font-size:32px !important;
+
+    }
+
+    h2{
+
+        font-size:24px !important;
+
+    }
+
+    p{
+
+        font-size:18px !important;
+
+        line-height:1.8;
+
+    }
+
+}

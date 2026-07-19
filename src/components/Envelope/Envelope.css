@@ -14,6 +14,8 @@
 
 }
 
+
+
 .envelope{
 
     width:320px;
@@ -25,6 +27,8 @@
     cursor:pointer;
 
 }
+
+
 
 .cover{
 
@@ -39,6 +43,8 @@
     clip-path:polygon(0 0,100% 0,50% 55%);
 
 }
+
+
 
 .letter{
 
@@ -63,5 +69,49 @@
     font-size:80px;
 
     box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+
+
+/* fonts */
+
+.arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+
+
+.english-text{
+
+    font-family:Georgia, "Times New Roman", serif;
+
+}
+
+@media (max-width:768px){
+
+    h1{
+
+        font-size:32px !important;
+
+    }
+
+    h2{
+
+        font-size:24px !important;
+
+    }
+
+    p{
+
+        font-size:18px !important;
+
+        line-height:1.8;
+
+    }
 
 }

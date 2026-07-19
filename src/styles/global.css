@@ -1,57 +1,37 @@
-/* Reset */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
 
 *{
-    margin:0;
-    padding:0;
+
     box-sizing:border-box;
+
 }
 
-html{
-
-    scroll-behavior:smooth;
-}
 
 body{
 
-    font-family:"Cairo",sans-serif;
+    margin:0;
 
-    overflow-x:hidden;
+    font-family:"Cairo", sans-serif;
 
-    background:#ffd6e7;
-
-    color:#2d2d2d;
 }
 
-a{
 
-    text-decoration:none;
+/* العربي */
+
+.arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
 }
 
-button{
 
-    border:none;
+/* الإنجليزي */
 
-    cursor:pointer;
+.english-text{
 
-    font-family:inherit;
-}
-
-img{
-
-    max-width:100%;
-    display:block;
-}
-
-:root{
-
-    --pink:#ff4f8b;
-
-    --lightPink:#ffd6e7;
-
-    --white:#ffffff;
-
-    --gold:#f7d774;
-
-    --dark:#2d2d2d;
+    font-family:Georgia, "Times New Roman", serif;
 
 }

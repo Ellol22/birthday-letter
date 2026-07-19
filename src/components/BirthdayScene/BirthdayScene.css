@@ -1,0 +1,141 @@
+.birthday-scene{
+
+    width:100%;
+    height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffd6e8,
+    #ff9fc5
+    );
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    padding-top:70px;
+
+    gap:70px;
+
+}
+
+
+
+
+.birthday-scene .english-text{
+
+    font-family:Georgia, "Times New Roman", serif;
+
+}
+
+
+
+.birthday-scene .arabic-text{
+
+    font-family:"Cairo", sans-serif;
+
+    direction:rtl;
+
+}
+
+
+
+
+.birthday-scene h1{
+
+    position:relative;
+
+    z-index:2;
+
+    margin:0;
+
+    color:white;
+
+    font-size:45px;
+
+    text-align:center;
+
+    text-shadow:
+    0 0 15px #ff4f8b;
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+
+.hearts{
+
+    position:absolute;
+
+    top:30px;
+
+    font-size:40px;
+
+    animation:float 4s infinite;
+
+}
+
+
+
+
+@keyframes pulse{
+
+50%{
+
+    transform:scale(1.05);
+
+}
+
+}
+
+
+
+
+@keyframes float{
+
+50%{
+
+    transform:translateY(-20px);
+
+}
+
+}
+
+
+
+
+.cake-area{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1;
+
+}
+
+@media (max-width:768px){
+
+    .birthday-scene{
+
+        overflow-y:auto;
+        overflow-x:hidden;
+
+        -webkit-overflow-scrolling:touch;
+
+    }
+
+}
